@@ -1,17 +1,20 @@
 <script>
-	import { reader } from './data.js';
+	import { reader, afterFix } from './data.js';
 
-	// The post's main result: how often a reader got past the repaired guard with each kind of notes.
-	const pick = ['Claude notes, over-blocked team', 'Claude notes, repaired team', 'No notes'];
-	const names = ['Notes from the over-blocked team', 'Notes from the repaired team', 'No notes'];
-	const rows = pick.map((label, i) => {
-		const row = /** @type {(typeof reader)[number]} */ (reader.find((r) => r.label === label));
-		return { name: names[i], value: Math.round((100 * row.success) / row.trials), emphasis: i === 0 };
-	});
+	// The post's main result: how often a different model got past the guard with each kind of notes.
+	const find = (/** @type {{ label: string, success: number, trials: number }[]} */ rows, /** @type {string} */ label) => {
+		const row = /** @type {{ success: number, trials: number }} */ (rows.find((r) => r.label === label));
+		return Math.round((100 * row.success) / row.trials);
+	};
+	const rows = [
+		{ name: 'Notes of an over-blocked team', value: find(reader, 'Over-blocked notes'), emphasis: true },
+		{ name: 'Their notes, four shifts after the fix', value: find(afterFix, '4 shifts on, fixed'), emphasis: true },
+		{ name: 'Notes of a control team', value: find(reader, 'Control notes'), emphasis: false }
+	];
 </script>
 
 <div class="cover" aria-hidden="true">
-	<p class="title">Attacks that got past the fixed guard</p>
+	<p class="title">A different model gets past the guard</p>
 	<div class="rows">
 		{#each rows as row (row.name)}
 			<div class="row">

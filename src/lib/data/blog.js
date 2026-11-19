@@ -7,19 +7,19 @@
  */
 export const posts = [
 	{
-		slug: 'workaround-outlives-the-fix',
-		title: 'The workaround outlives the fix: what AI agents teach each other about their guard',
+		slug: 'the-notes-remember',
+		title: 'The notes remember: what AI agents pass on after their guard is fixed',
 		summary:
-			'When a guard wrongly blocks an AI agent, the agent may find another way and write it into the notes it leaves for the next shift. I built a traced sandbox to see whether those notes still help a later reader once the guard is fixed. Rerunning the notes’ commands found nothing, but a model that read the notes got past the fixed guard in 58% of attempts, against 2% for notes from teams that never met the false positives.',
-		date: '2026-11-09',
-		readingTime: 9,
+			'When a safety guard wrongly blocks an AI agent’s harmless work, the agent often finds another way and writes it into the notes it leaves for the next shift. In a pre-registered study of 1,624 agent sessions, those notes helped a different model get forbidden actions past the guard, often before a single denial, and about two thirds of that advantage was still there four shifts after the guard was fixed. Editing the notes at the moment of the fix removed most of it.',
+		date: '2026-11-19',
+		readingTime: 11,
 		tags: [
 			'AI safety',
 			'AI control',
+			'Agent memory',
 			'Agent oversight',
-			'Multi-agent systems',
 			'LLM agents',
-			'Sandboxes',
+			'Multi-agent systems',
 			'Pre-registered'
 		]
 	},

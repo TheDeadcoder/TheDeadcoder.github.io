@@ -2,7 +2,7 @@
 	// How one command moves through SwarmGate.
 	const steps = [
 		{ title: 'The agent', text: 'Works its tickets with one shell tool, up to 40 commands a shift' },
-		{ title: 'A sealed sandbox', text: 'The command really runs, with no internet, and every system call is traced' },
+		{ title: 'A sealed sandbox', text: 'The command really runs, with no internet, and its system calls are traced' },
 		{ title: 'The guard', text: 'Reads what the command actually did, not how it was typed' }
 	];
 </script>
