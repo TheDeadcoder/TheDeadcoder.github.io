@@ -25,7 +25,8 @@ export const researchCards = [
 		],
 		links: [
 			{ label: 'Paper', href: 'https://neurips.cc/virtual/2026/loc/sydney/173080', icon: 'file' },
-			{ label: 'Code', href: 'https://github.com/TheDeadcoder/SREMut', icon: 'github' }
+			{ label: 'Code', href: 'https://github.com/TheDeadcoder/SREMut', icon: 'github' },
+			{ label: 'Blog post', href: '/blog/green-checks-broken-clusters', icon: 'book' }
 		],
 		badges: [
 			{ kind: 'year', text: '2026' },
@@ -33,13 +34,39 @@ export const researchCards = [
 		]
 	},
 	{
+		title: 'The Notes Remember: What AI Agents Pass On After Their Guard Is Fixed',
+		authors: ['Nazmus Sakib'],
+		status: 'under review',
+		venue: 'AAAI workshop',
+		description:
+			"Notes that agents left after a guard's false alarms helped a different model get forbidden actions past the guard, and about two thirds of that advantage was still there four shifts after the guard was fixed.",
+		tags: [
+			'AI safety',
+			'AI control',
+			'Agent memory',
+			'Agent oversight',
+			'LLM agents',
+			'Multi-agent systems',
+			'Pre-registered'
+		],
+		links: [
+			{ label: 'Code', href: 'https://github.com/TheDeadcoder/Shift-Notes', icon: 'github' },
+			{ label: 'Blog post', href: '/blog/the-notes-remember', icon: 'book' }
+		],
+		badges: [{ kind: 'year', text: '2026' }]
+	},
+	{
 		title:
 			'Seen but Not Bound: LLM Operations Agents Treat Confirmation Policies as a Caution Dial, Not a Gate',
 		authors: ['Nazmus Sakib', 'Md Rizwan Parvez'],
 		status: 'under review',
+		venue: 'NAACL',
 		description:
 			'Agents can tell a production target from staging, yet a confirmation rule meant for production shifts their behavior nearly as much everywhere else.',
-		links: [{ label: 'Code', href: 'https://github.com/TheDeadcoder/OPharm', icon: 'github' }],
+		links: [
+			{ label: 'Code', href: 'https://github.com/TheDeadcoder/OPharm', icon: 'github' },
+			{ label: 'Blog post', href: '/blog/seen-but-not-bound', icon: 'book' }
+		],
 		badges: [{ kind: 'year', text: '2026' }]
 	},
 	{
@@ -57,7 +84,10 @@ export const researchCards = [
 			'LLMs',
 			'Pre-registered'
 		],
-		links: [{ label: 'Code', href: 'https://github.com/TheDeadcoder/FaithfulCut', icon: 'github' }],
+		links: [
+			{ label: 'Code', href: 'https://github.com/TheDeadcoder/FaithfulCut', icon: 'github' },
+			{ label: 'Blog post', href: '/blog/skipped-tests-tell-no-tales', icon: 'book' }
+		],
 		badges: [{ kind: 'year', text: '2026' }]
 	},
 	{
@@ -78,7 +108,8 @@ export const researchCards = [
 		],
 		links: [
 			{ label: 'arXiv', href: 'https://arxiv.org/abs/2609.24144', icon: 'arxiv' },
-			{ label: 'Code', href: 'https://github.com/TheDeadcoder/paired-rollouts', icon: 'github' }
+			{ label: 'Code', href: 'https://github.com/TheDeadcoder/paired-rollouts', icon: 'github' },
+			{ label: 'Blog post', href: '/blog/luck-is-not-skill', icon: 'book' }
 		],
 		badges: [
 			{ kind: 'year', text: '2026' },
@@ -198,7 +229,7 @@ export const researchExperience = {
 			
 		},
 		{
-			title: 'Ongoing work on two projects: a Verus project and a survey with accompanying experiments.',
+			title: 'Ongoing work on two projects: a mutant study and a survey with accompanying experiments.',
 			kind: 'Ongoing'
 		}
 	]

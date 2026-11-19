@@ -54,7 +54,13 @@
 {#snippet textLinks(/** @type {{ label: string, href: string }[]} */ items)}
 	<p class="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm">
 		{#each items as link (link.href)}
-			<a href={link.href} target="_blank" rel="noopener noreferrer" class={textLink}>{link.label}</a>
+			{@const external = !link.href.startsWith('/')}
+			<a
+				href={link.href}
+				target={external ? '_blank' : undefined}
+				rel={external ? 'noopener noreferrer' : undefined}
+				class={textLink}>{link.label}</a
+			>
 		{/each}
 	</p>
 {/snippet}

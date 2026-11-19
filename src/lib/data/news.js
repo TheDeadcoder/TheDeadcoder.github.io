@@ -4,6 +4,19 @@
  */
 export const news = [
 	{
+		date: '2026-11',
+		text: [
+			{
+				text: 'The Notes Remember',
+				href: 'https://github.com/TheDeadcoder/Shift-Notes',
+				title: true
+			},
+			' is under review at an AAAI workshop, with code and records public in ',
+			{ text: 'Shift-Notes', href: 'https://github.com/TheDeadcoder/Shift-Notes' },
+			'.'
+		]
+	},
+	{
 		date: '2026-10',
 		text: [
 			'Opened two pull requests to Kestra: a ',

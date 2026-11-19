@@ -124,10 +124,11 @@
 					<div class="mt-5 flex flex-wrap items-center gap-2">
 						{#each card.links as link}
 							{#if link.href}
+								{@const external = !link.href.startsWith('/')}
 								<a
 									href={link.href}
-									target="_blank"
-									rel="noopener noreferrer"
+									target={external ? '_blank' : undefined}
+									rel={external ? 'noopener noreferrer' : undefined}
 									class="inline-flex w-fit items-center gap-1.5 rounded-lg border border-line px-2.5 py-1.5 text-[12.5px] font-medium text-ink-muted transition-colors hover:border-line-strong hover:text-ink"
 								>
 									<Icon name={link.icon ?? 'external'} size={14} />
