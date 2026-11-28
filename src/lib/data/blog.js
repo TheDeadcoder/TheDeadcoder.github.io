@@ -121,3 +121,12 @@ export const posts = [
 		]
 	}
 ];
+
+/**
+ * Old slugs of renamed posts, mapped to their current slug. Each old URL is prerendered
+ * as a page that redirects to the new one, so shared links keep working.
+ * @type {Record<string, string>}
+ */
+export const renamed = {
+	'workaround-outlives-the-fix': 'the-notes-remember'
+};

@@ -1,13 +1,18 @@
-import { error } from '@sveltejs/kit';
-import { posts } from '$data/blog.js';
+import { error, redirect } from '@sveltejs/kit';
+import { posts, renamed } from '$data/blog.js';
 
 const bodies = import.meta.glob('/src/lib/blog/*/Post.svelte');
 
 /** @type {() => { slug: string }[]} */
-export const entries = () => posts.map(({ slug }) => ({ slug }));
+export const entries = () => [
+	...posts.map(({ slug }) => ({ slug })),
+	...Object.keys(renamed).map((slug) => ({ slug }))
+];
 
 /** @param {{ params: { slug: string } }} event */
 export async function load({ params }) {
+	if (renamed[params.slug]) redirect(308, `/blog/${renamed[params.slug]}`);
+
 	const index = posts.findIndex((post) => post.slug === params.slug);
 	const body = bodies[`/src/lib/blog/${params.slug}/Post.svelte`];
 	if (index === -1 || !body) error(404, 'Not found');
