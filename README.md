@@ -42,7 +42,7 @@ site.
 | `blog.js`          | Blog posts: slug, title, summary, date, reading time, tags   |
 | `education.js`     | Degrees, honours, coursework, certificate links              |
 | `achievements.js`  | Competitions grouped by year, with certificate images        |
-| `skills.js`        | Skill groups and certifications                              |
+| `skills.js`        | Test scores, skill groups and certifications                 |
 
 Each paper, and each contribution under an open-source project, carries a single `status` field
 (for example `'under review'` or `'merged'`). Editing that one field updates the word and its

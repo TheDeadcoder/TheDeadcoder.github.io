@@ -57,6 +57,42 @@ import yolo from '$lib/logos/yolo.svg';
 import modal from '$lib/logos/modal.svg';
 import runpod from '$lib/logos/runpod.svg';
 
+import { socials } from './site.js';
+
+/** @param {string} label */
+const profile = (label) => socials.find((social) => social.label === label)?.href ?? '';
+
+/**
+ * Two skills measured by outside tests, shown first on the Skills tab. `spoken` replaces a
+ * value that a screen reader would read badly.
+ */
+export const competitiveProgramming = {
+	stats: [
+		{ value: '2,000+', label: 'Problems solved', source: 'Codeforces' },
+		{ value: '1730', label: 'Highest rating (Expert)', source: 'Codeforces' },
+		{ value: '6★', spoken: '6 stars', label: 'Problem Solving badge', source: 'HackerRank' }
+	],
+	links: [
+		{ label: 'Codeforces profile', icon: 'codeforces', href: profile('Codeforces') },
+		{ label: 'HackerRank profile', icon: 'hackerrank', href: profile('HackerRank') }
+	]
+};
+
+/** IELTS bands run from 0 to 9 in half-band steps. */
+export const ielts = {
+	test: 'IELTS Academic',
+	provider: 'British Council',
+	taken: 'November 2026',
+	overall: 8,
+	cefr: 'C1',
+	sections: [
+		{ name: 'Listening', band: 8 },
+		{ name: 'Reading', band: 8.5 },
+		{ name: 'Writing', band: 7.5 },
+		{ name: 'Speaking', band: 7 }
+	]
+};
+
 export const skillGroups = [
 	{
 		name: 'AI & Machine Learning',
@@ -82,7 +118,7 @@ export const skillGroups = [
 		]
 	},
 	{
-		name: 'Languages',
+		name: 'Programming languages',
 		icon: 'code',
 		summary: 'Day-to-day working languages.',
 		skills: [

@@ -45,6 +45,8 @@
 		layers:
 			'<path d="m12.83 2.18 8.24 4.12a1 1 0 0 1 0 1.4l-8.24 4.12a2 2 0 0 1-1.66 0L2.93 7.7a1 1 0 0 1 0-1.4l8.24-4.12a2 2 0 0 1 1.66 0Z"/><path d="m2.93 12.3 8.24 4.12a2 2 0 0 0 1.66 0l8.24-4.12M2.93 17.3l8.24 4.12a2 2 0 0 0 1.66 0l8.24-4.12"/>',
 		filter: '<path d="M3 5h18M7 12h10M10 19h4"/>',
+		terminal: '<path d="m4 17 6-6-6-6M12 19h8"/>',
+		languages: '<path d="m5 8 6 6M4 14l6-6 2-3M2 5h12M7 2h1M22 22l-5-10-5 10M14 18h6"/>',
 
 		// Brand marks drawn in the same stroke language as the rest of the set,
 		// so the social row stays monochrome and consistent.

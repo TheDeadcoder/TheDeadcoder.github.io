@@ -2,6 +2,7 @@
 	import SectionHeading from '../SectionHeading.svelte';
 	import Icon from '../Icon.svelte';
 	import Tag from '../Tag.svelte';
+	import Scores from '../skills/Scores.svelte';
 	import { reveal } from '$lib/actions/reveal.js';
 	import { skillGroups, certifications } from '$data/skills.js';
 </script>
@@ -9,9 +10,13 @@
 <SectionHeading
 	icon="sparkles"
 	eyebrow="Skills"
-	title="Toolkit & certifications"
-	lead="The stack I reach for, grouped by what I actually use it to build."
+	title="Toolkit, scores & certifications"
+	lead="The stack I reach for, grouped by what I actually use it to build, then two skills measured by outside tests."
 />
+
+<h3 class="mb-4 text-[13px] font-semibold tracking-wide text-ink-subtle uppercase">
+	Toolkit
+</h3>
 
 <div class="grid items-start gap-4 lg:grid-cols-2">
 	{#each skillGroups as group, i (group.name)}
@@ -27,7 +32,7 @@
 					<Icon name={group.icon} size={17} />
 				</span>
 				<div>
-					<h3 class="text-[15.5px] font-semibold">{group.name}</h3>
+					<h4 class="text-[15.5px] font-semibold">{group.name}</h4>
 					<p class="mt-0.5 text-[13px] text-ink-subtle">{group.summary}</p>
 				</div>
 			</div>
@@ -53,6 +58,12 @@
 		</section>
 	{/each}
 </div>
+
+<h3 class="mt-12 mb-4 text-[13px] font-semibold tracking-wide text-ink-subtle uppercase">
+	Scores &amp; ratings
+</h3>
+
+<Scores />
 
 <h3 class="mt-12 mb-4 text-[13px] font-semibold tracking-wide text-ink-subtle uppercase">
 	Certifications
