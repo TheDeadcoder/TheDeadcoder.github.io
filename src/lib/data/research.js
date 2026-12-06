@@ -235,6 +235,38 @@ export const researchExperience = {
 	]
 };
 
+/** @param {string} name */
+const collaborator = (name) =>
+	researchExperience.collaboration.people.find((person) => person.name.startsWith(name))?.url ?? '';
+
+/**
+ * Current research, shown after the bio in the About view. Strings and links,
+ * in the same format as news items.
+ */
+export const ongoingResearch = [
+	'I am currently a research intern in the ',
+	{ text: 'UIUC++ Summer Research in Software Engineering program', href: researchExperience.program.href },
+	' (SRSE 2026), working with ',
+	{ text: 'Prof. Darko Marinov', href: collaborator('Prof. Darko Marinov') },
+	' (UIUC) and ',
+	{ text: 'Prof. Wenxi Wang', href: collaborator('Prof. Wenxi Wang') },
+	' (UVA) on research at the intersection of AI and software engineering.'
+];
+
+/**
+ * Program committees and reviewing, newest first. Shown under research experience. `href` is
+ * optional and links the venue.
+ * @type {{ role: string, venue: string, href?: string, detail?: string, year: string }[]}
+ */
+export const academicService = [
+	{
+		role: 'Program committee member',
+		venue: 'ICSE 2027 Artifact Evaluation Track',
+		detail: '49th International Conference on Software Engineering',
+		year: '2027'
+	}
+];
+
 export const researchInterests = [
 	{
 		name: 'AI for Software Engineering and SRE',

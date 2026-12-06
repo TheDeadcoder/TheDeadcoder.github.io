@@ -2,7 +2,7 @@
 	import { tick } from 'svelte';
 	import Icon from '../Icon.svelte';
 	import { site, socials } from '$data/site.js';
-	import { papers, focusAreas } from '$data/research.js';
+	import { papers, focusAreas, ongoingResearch } from '$data/research.js';
 	import { openSource } from '$data/opensource.js';
 	import { news } from '$data/news.js';
 	import { isSettled, statusLabel } from '$lib/status.js';
@@ -123,6 +123,14 @@
 			{#each site.bio as paragraph (paragraph)}
 				<p>{paragraph}</p>
 			{/each}
+			<p>
+				{#each ongoingResearch as part, j (j)}{#if typeof part === 'string'}{part}{:else}<a
+							href={part.href}
+							target="_blank"
+							rel="noopener noreferrer"
+							class={inlineLink}>{part.text}</a
+						>{/if}{/each}
+			</p>
 		</div>
 
 		<!-- <figure class="mt-12 lg:mt-16">

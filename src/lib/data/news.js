@@ -4,6 +4,10 @@
  */
 export const news = [
 	{
+		date: '2026-12',
+		text: ['Joined the program committee of the ICSE 2027 Artifact Evaluation Track.']
+	},
+	{
 		date: '2026-11',
 		text: ['Scored an overall band 8 in IELTS Academic.']
 	},

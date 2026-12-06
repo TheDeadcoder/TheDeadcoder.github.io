@@ -7,6 +7,7 @@
 	import {
 		researchCards,
 		researchExperience,
+		academicService,
 		researchInterests,
 		collaborationNote
 	} from '$data/research.js';
@@ -229,6 +230,47 @@
 		</div>
 	</div>
 </article>
+
+{#if academicService.length}
+	<h3 class="mt-12 mb-4 text-[13px] font-semibold tracking-wide text-ink-subtle uppercase">
+		Academic service
+	</h3>
+
+	<article
+		use:reveal
+		class="rounded-2xl border border-line bg-surface p-5 transition-colors hover:border-line-strong sm:p-7"
+	>
+		<ul class="divide-y divide-line">
+			{#each academicService as item (item.venue)}
+				<li class="flex items-start justify-between gap-4 py-4 first:pt-0 last:pb-0">
+					<div class="min-w-0">
+						<p class="text-[15px] font-semibold">{item.role}</p>
+						<p class="mt-1 text-[14px] text-ink-muted">
+							{#if item.href}
+								<a
+									href={item.href}
+									target="_blank"
+									rel="noopener noreferrer"
+									class="font-medium text-accent hover:underline">{item.venue}</a
+								>
+							{:else}
+								<span class="font-medium text-ink">{item.venue}</span>
+							{/if}
+						</p>
+						{#if item.detail}
+							<p class="mt-0.5 text-[13px] text-ink-subtle">{item.detail}</p>
+						{/if}
+					</div>
+					<span
+						class="shrink-0 rounded-md bg-accent-soft px-2 py-0.5 font-mono text-[11px] font-medium text-accent"
+					>
+						{item.year}
+					</span>
+				</li>
+			{/each}
+		</ul>
+	</article>
+{/if}
 
 <h3 class="mt-12 mb-4 text-[13px] font-semibold tracking-wide text-ink-subtle uppercase">
 	Research interests
