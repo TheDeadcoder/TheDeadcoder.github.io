@@ -7,6 +7,23 @@
  */
 export const posts = [
 	{
+		slug: 'the-missing-premise',
+		title: 'The missing premise: when a checked proof rests on an invented fact',
+		summary:
+			'A solver can prove that a security claim follows from the premises it was handed. It cannot tell whether any record states those premises. On 70 fictional evidence dossiers with solver-fixed answers, a checker certified 28 claims as supported and 22 of them were false assurance. Showing a reviewer one premise and the single line it cites recovered eight of those; rereading the whole dossier recovered one. The four that no citation audit can fix are a different failure: an active record the draft never cited.',
+		date: '2026-12-08',
+		readingTime: 11,
+		tags: [
+			'AI safety',
+			'Security assurance',
+			'Formal verification',
+			'SMT solvers',
+			'Threat modelling',
+			'LLM agents',
+			'Evaluation methodology'
+		]
+	},
+	{
 		slug: 'the-notes-remember',
 		title: 'The notes remember: what AI agents pass on after their guard is fixed',
 		summary:
