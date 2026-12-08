@@ -48,6 +48,9 @@
 	<meta property="og:description" content={post.summary} />
 	<meta property="og:url" content={url} />
 	<meta property="og:image" content="{site.url}{site.ogImage}" />
+	<meta property="og:image:width" content="1200" />
+	<meta property="og:image:height" content="630" />
+	<meta property="og:image:alt" content={site.ogImageAlt} />
 	<meta property="article:published_time" content={post.date} />
 	{#each post.tags as tag (tag)}
 		<meta property="article:tag" content={tag} />
@@ -57,6 +60,7 @@
 	<meta name="twitter:title" content={post.title} />
 	<meta name="twitter:description" content={post.summary} />
 	<meta name="twitter:image" content="{site.url}{site.ogImage}" />
+	<meta name="twitter:image:alt" content={site.ogImageAlt} />
 
 	{@html `<script type="application/ld+json">${JSON.stringify(jsonLd)}</` + `script>`}
 </svelte:head>

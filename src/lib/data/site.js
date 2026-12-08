@@ -31,7 +31,11 @@ export const site = {
 	// phone: '+880-1759948779', // uncomment to surface publicly
 	avatar: '/images/profile.webp',
 	avatarFallback: '/images/profile.png',
-	ogImage: '/og.png',
+	// Link preview image, made from scripts/og-image.html. Bump `v` whenever the image
+	// changes: social sites cache previews by URL, so a new URL makes them fetch it again.
+	ogImage: '/og.png?v=2',
+	ogImageAlt:
+		'Nazmus Sakib, Lecturer in Computer Science and Engineering at BRAC University. Research interests: AI for Software Engineering and SRE, LLM Post-Training, AI Safety, NLP, Agentic Systems and Human-Computer Interaction.',
 	resume: '/cv.pdf',
 	alumniOf: 'Bangladesh University of Engineering and Technology',
 	worksFor: 'BRAC University'

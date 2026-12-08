@@ -1,0 +1,137 @@
+<!doctype html>
+<!--
+  Source of static/og.png, the 1200x630 preview image for links to the site. To regenerate
+  it after editing, run the command in the README's "Link preview image" section.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<link
+	rel="stylesheet"
+	href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&display=block"
+/>
+<style>
+	:root {
+		--bg: #f2f4f3;
+		--surface-2: #e4eae7;
+		--line: #d5dcda;
+		--line-strong: #b9c4c0;
+		--ink: #1a2327;
+		--ink-muted: #4f5c60;
+		--accent: #006a4e;
+	}
+	* { box-sizing: border-box; margin: 0; padding: 0; }
+	html, body { width: 1200px; height: 630px; overflow: hidden; }
+	body {
+		background: var(--bg);
+		color: var(--ink);
+		font-family: 'IBM Plex Sans', sans-serif;
+		-webkit-font-smoothing: antialiased;
+	}
+	.card {
+		position: relative;
+		display: grid;
+		grid-template-columns: minmax(0, 1fr) 312px;
+		gap: 64px;
+		height: 100%;
+		padding: 64px 72px 60px 80px;
+	}
+	.card::before {
+		/* A single accent rule on the left edge. */
+		content: '';
+		position: absolute;
+		left: 0; top: 0; bottom: 0;
+		width: 8px;
+		background: var(--accent);
+	}
+	.text { display: flex; flex-direction: column; min-width: 0; }
+	.eyebrow {
+		font-family: 'JetBrains Mono', monospace;
+		font-size: 18px;
+		font-weight: 500;
+		color: var(--accent);
+	}
+	h1 {
+		margin-top: 26px;
+		font-family: 'Newsreader', serif;
+		font-variation-settings: 'opsz' 72;
+		font-weight: 500;
+		font-size: 92px;
+		line-height: 1;
+		letter-spacing: -0.015em;
+	}
+	.position {
+		margin-top: 18px;
+		font-size: 25px;
+		line-height: 1.35;
+		color: var(--ink-muted);
+	}
+	.interests { margin-top: auto; }
+	.label {
+		font-family: 'JetBrains Mono', monospace;
+		font-size: 16px;
+		font-weight: 500;
+		letter-spacing: 0.14em;
+		text-transform: uppercase;
+		color: var(--ink-muted);
+	}
+	.areas {
+		margin-top: 16px;
+		display: flex;
+		flex-wrap: wrap;
+		gap: 12px 10px;
+		list-style: none;
+	}
+	.areas li {
+		border: 1.5px solid var(--line-strong);
+		border-radius: 999px;
+		padding: 8px 18px;
+		font-size: 21px;
+		line-height: 1.3;
+		color: var(--ink);
+		background: #fbfcfc;
+	}
+	.portrait {
+		position: relative;
+		width: 312px;
+		height: 100%;
+		border-radius: 28px;
+		background: var(--surface-2);
+		overflow: hidden;
+	}
+	/* The cutout's visible body ends 65px above the image's bottom edge (of 520), so
+	   shift it down by that much, scaled, to sit the body on the panel's bottom edge. */
+	.portrait img {
+		position: absolute;
+		width: 495px;
+		height: 595px;
+		left: calc((312px - 495px) / 2);
+		bottom: -74px;
+	}
+</style>
+</head>
+<body>
+	<main class="card">
+		<div class="text">
+			<p class="eyebrow">portfolio.nazmus-sakib-touhid.app</p>
+			<h1>Nazmus Sakib</h1>
+			<p class="position">Lecturer in Computer Science and Engineering,<br />BRAC University</p>
+			<!-- The research interests shown as pills on the homepage (focusAreas in research.js). -->
+			<div class="interests">
+				<p class="label">Research interests</p>
+				<ul class="areas">
+					<li>AI for Software Engineering and SRE</li>
+					<li>LLM Post-Training</li>
+					<li>AI Safety</li>
+					<li>NLP</li>
+					<li>Agentic Systems</li>
+					<li>Human-Computer Interaction</li>
+				</ul>
+			</div>
+		</div>
+		<div class="portrait">
+			<img src="../static/images/profile.webp" alt="" />
+		</div>
+	</main>
+</body>
+</html>

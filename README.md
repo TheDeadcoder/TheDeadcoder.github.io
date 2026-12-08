@@ -49,6 +49,18 @@ Each paper, and each contribution under an open-source project, carries a single
 marker everywhere it appears. A project with several contributions lists them newest first. The
 Projects tab lists every open-source project; the About view leaves out those marked `home: false`.
 
+### Link preview image
+
+`static/og.png` is the 1200x630 image shown when a link to the site or a blog post is shared. It
+is made from `scripts/og-image.html`, which uses the site's fonts and colours and the portrait in
+`static/images/`. After editing that file, render it with Chrome from the project root:
+
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars --force-device-scale-factor=1 --allow-file-access-from-files --window-size=1200,630 --virtual-time-budget=10000 --screenshot="$PWD/static/og.png" "file://$PWD/scripts/og-image.html"
+```
+
+Then bump the `v` in `ogImage` in `src/lib/data/site.js`, so social sites fetch the new image.
+
 ### Adding a blog post
 
 1. Add an entry to the top of `posts` in `src/lib/data/blog.js` (newest first).

@@ -62,7 +62,7 @@
 	<meta property="og:image" content="{site.url}{site.ogImage}" />
 	<meta property="og:image:width" content="1200" />
 	<meta property="og:image:height" content="630" />
-	<meta property="og:image:alt" content="{site.name} | {site.role}" />
+	<meta property="og:image:alt" content={site.ogImageAlt} />
 	<meta property="og:locale" content="en_US" />
 	<meta property="profile:first_name" content="Nazmus" />
 	<meta property="profile:last_name" content="Sakib" />
@@ -71,6 +71,7 @@
 	<meta name="twitter:title" content={site.name} />
 	<meta name="twitter:description" content={site.description} />
 	<meta name="twitter:image" content="{site.url}{site.ogImage}" />
+	<meta name="twitter:image:alt" content={site.ogImageAlt} />
 
 	{@html `<script type="application/ld+json">${JSON.stringify(jsonLd)}</` + `script>`}
 	{@html `<script type="application/ld+json">${JSON.stringify(websiteLd)}</` + `script>`}
