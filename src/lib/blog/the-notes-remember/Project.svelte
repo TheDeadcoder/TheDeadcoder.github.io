@@ -10,9 +10,18 @@
 		study plans and the records are open. The records hold the results, not the text of the agents'
 		notes.
 	</p>
-	<p class="mt-2 inline-flex items-center gap-1.5 text-sm text-ink">
-		<span aria-hidden="true" class="size-[7px] shrink-0 rounded-full border-[1.5px] border-accent"></span>
-		A paper on this work is under review at an AAAI workshop
+	<p class="mt-2 flex items-start gap-1.5 text-sm text-ink">
+		<span aria-hidden="true" class="mt-[6.5px] size-[7px] shrink-0 rounded-full bg-accent"></span>
+		<span>
+			A paper on this work was accepted at the AAAI 2027 workshop
+			<a
+				href="https://llm-agents-under-threat.github.io/"
+				target="_blank"
+				rel="noopener noreferrer"
+				class="font-medium text-accent underline decoration-accent/35 underline-offset-4 transition-colors hover:decoration-accent"
+				>LLM Agents Under Threat in Cyberspace</a
+			>. Paper forthcoming.
+		</span>
 	</p>
 	<p class="mt-4 flex items-center gap-2.5 text-sm">
 		<Icon name="github" size={16} class="shrink-0 text-ink-muted" />

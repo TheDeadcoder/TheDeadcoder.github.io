@@ -137,8 +137,9 @@
 								</a>
 							{:else}
 								<span
-									class="inline-flex w-fit items-center rounded-lg border border-line px-2.5 py-1.5 text-[12.5px] font-medium text-ink-subtle"
+									class="inline-flex w-fit items-center gap-1.5 rounded-lg border border-dashed border-line-strong px-2.5 py-1.5 text-[12.5px] font-medium text-ink-subtle"
 								>
+									{#if link.icon}<Icon name={link.icon} size={14} />{/if}
 									{link.label}
 								</span>
 							{/if}

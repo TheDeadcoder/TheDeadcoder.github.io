@@ -4,7 +4,8 @@ import uiucSrse from '$lib/logos/uiuc-SRSE-2026.png';
 /**
  * Shared by the About view and the Research tab. `status` is one of 'accepted',
  * 'published', 'preprint', 'under review' or 'ongoing'. The About view lists
- * every entry except ongoing work and links each title to its first link.
+ * every entry except ongoing work and links each title to its first link that has an `href`.
+ * A link without `href` is shown as plain text, such as a paper that is not out yet.
  */
 export const researchCards = [
 	{
@@ -36,8 +37,9 @@ export const researchCards = [
 	{
 		title: 'The Notes Remember: What AI Agents Pass On After Their Guard Is Fixed',
 		authors: ['Nazmus Sakib'],
-		status: 'under review',
-		venue: 'AAAI workshop',
+		status: 'accepted',
+		venue: 'AAAI 2027 workshop “LLM Agents Under Threat in Cyberspace”',
+		venueHref: 'https://llm-agents-under-threat.github.io/',
 		description:
 			"Notes that agents left after a guard's false alarms helped a different model get forbidden actions past the guard, and about two thirds of that advantage was still there four shifts after the guard was fixed.",
 		tags: [
@@ -50,10 +52,14 @@ export const researchCards = [
 			'Pre-registered'
 		],
 		links: [
+			{ label: 'Paper forthcoming', icon: 'file' },
 			{ label: 'Code', href: 'https://github.com/TheDeadcoder/Shift-Notes', icon: 'github' },
 			{ label: 'Blog post', href: '/blog/the-notes-remember', icon: 'book' }
 		],
-		badges: [{ kind: 'year', text: '2026' }]
+		badges: [
+			{ kind: 'year', text: '2027' },
+			{ kind: 'text', text: 'Peer-reviewed workshop paper' }
+		]
 	},
 	{
 		title:

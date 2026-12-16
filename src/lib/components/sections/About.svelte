@@ -51,16 +51,20 @@
 	</span>
 {/snippet}
 
-{#snippet textLinks(/** @type {{ label: string, href: string }[]} */ items)}
+{#snippet textLinks(/** @type {{ label: string, href?: string }[]} */ items)}
 	<p class="mt-2 flex flex-wrap gap-x-5 gap-y-1 text-sm">
-		{#each items as link (link.href)}
-			{@const external = !link.href.startsWith('/')}
-			<a
-				href={link.href}
-				target={external ? '_blank' : undefined}
-				rel={external ? 'noopener noreferrer' : undefined}
-				class={textLink}>{link.label}</a
-			>
+		{#each items as link (link.label)}
+			{#if link.href}
+				{@const external = !link.href.startsWith('/')}
+				<a
+					href={link.href}
+					target={external ? '_blank' : undefined}
+					rel={external ? 'noopener noreferrer' : undefined}
+					class={textLink}>{link.label}</a
+				>
+			{:else}
+				<span class="text-ink-muted">{link.label}</span>
+			{/if}
 		{/each}
 	</p>
 {/snippet}
@@ -154,14 +158,20 @@
 
 			<ul class="mt-8 space-y-8">
 				{#each papers as paper (paper.title)}
+					{@const titleHref = paper.links.find((link) => link.href)?.href}
 					<li>
 						<h3 class="font-serif text-lg leading-snug font-medium tracking-normal lg:text-[19px]">
-							<a
-								href={paper.links[0].href}
-								target="_blank"
-								rel="noopener noreferrer"
-								class={titleLink}>{paper.title}</a
-							>
+							{#if titleHref}
+								{@const external = !titleHref.startsWith('/')}
+								<a
+									href={titleHref}
+									target={external ? '_blank' : undefined}
+									rel={external ? 'noopener noreferrer' : undefined}
+									class={titleLink}>{paper.title}</a
+								>
+							{:else}
+								{paper.title}
+							{/if}
 						</h3>
 						{#if paper.authors?.length}
 							<p class="mt-1.5 text-sm text-ink-muted">

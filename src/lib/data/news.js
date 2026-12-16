@@ -5,6 +5,19 @@
 export const news = [
 	{
 		date: '2026-12',
+		text: [
+			{
+				text: 'The Notes Remember',
+				href: 'https://github.com/TheDeadcoder/Shift-Notes',
+				title: true
+			},
+			' was accepted at the AAAI 2027 workshop ',
+			{ text: 'LLM Agents Under Threat in Cyberspace', href: 'https://llm-agents-under-threat.github.io/' },
+			'. Paper forthcoming.'
+		]
+	},
+	{
+		date: '2026-12',
 		text: ['Joined the program committee of the ICSE 2027 Artifact Evaluation Track.']
 	},
 	{
