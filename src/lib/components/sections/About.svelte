@@ -183,6 +183,7 @@
 						<p class="mt-1 flex flex-wrap items-center gap-x-3 gap-y-0.5 text-sm text-ink-muted">
 							{@render status(paper.status)}
 							{#if paper.venue}<span>{paper.venue}</span>{/if}
+							{#if paper.venueNote}<span>{paper.venueNote}</span>{/if}
 						</p>
 						<p class="mt-2.5">{paper.description}</p>
 						{@render textLinks(paper.links)}

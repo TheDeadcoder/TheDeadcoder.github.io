@@ -4,8 +4,10 @@
 	import Tag from '../Tag.svelte';
 	import { reveal } from '$lib/actions/reveal.js';
 	import { isSettled, statusLabel } from '$lib/status.js';
+	import { site } from '$data/site.js';
 	import {
 		researchCards,
+		authorProfiles,
 		researchExperience,
 		academicService,
 		researchInterests,
@@ -46,6 +48,19 @@
 					<h4 class="text-[17px] leading-snug font-semibold text-balance sm:text-[19px]">
 						{card.title}
 					</h4>
+
+					{#if card.authors?.length}
+						<p class="mt-1.5 text-[14px] text-ink-muted">
+							{#each card.authors as author, i (author)}{i > 0 ? ', ' : ''}{#if authorProfiles[author]}<a
+										href={authorProfiles[author]}
+										target="_blank"
+										rel="noopener noreferrer"
+										class="text-accent hover:underline">{author}</a
+									>{:else}<span class={author === site.name ? 'font-semibold text-accent' : ''}
+										>{author}</span
+									>{/if}{/each}
+						</p>
+					{/if}
 
 					{#if card.description}
 						<p class="mt-2 text-[14px] leading-relaxed text-ink-muted">
@@ -110,6 +125,10 @@
 						{:else}
 							<span>{card.venue}</span>
 						{/if}
+					{/if}
+					{#if card.venueNote}
+						<span class="max-sm:hidden" aria-hidden="true">·</span>
+						<span>{card.venueNote}</span>
 					{/if}
 				</p>
 

@@ -2,36 +2,55 @@ import woa from '$lib/logos/woa.png';
 import uiucSrse from '$lib/logos/uiuc-SRSE-2026.png';
 
 /**
+ * Co-authors' profile pages, by the name used in `authors`. Anyone missing is shown as plain text.
+ * @type {Record<string, string>}
+ */
+export const authorProfiles = {
+	'Sakib Mohammed Sobaha': 'https://scholar.google.com/citations?user=r1N-HNUAAAAJ&hl=en',
+	'Md Rizwan Parvez': 'https://scholar.google.com/citations?user=KhC8rtcAAAAJ&hl=en',
+	'Anindya Iqbal': 'https://scholar.google.com/citations?user=jAuiNFgAAAAJ&hl=en'
+};
+
+/**
  * Shared by the About view and the Research tab. `status` is one of 'accepted',
  * 'published', 'preprint', 'under review' or 'ongoing'. The About view lists
  * every entry except ongoing work and links each title to its first link that has an `href`.
  * A link without `href` is shown as plain text, such as a paper that is not out yet.
+ * `venueNote` is optional and follows the venue, for example an acceptance rate.
+ * `authors` is in paper order; names found in `authorProfiles` are links on the Research tab.
  */
 export const researchCards = [
 	{
-		title: 'Passing Without Repairing: Verifier Blind Spots in a Live SRE Agent Benchmark',
-		authors: ['Nazmus Sakib'],
+		title:
+			'Tasks Are Tests, Verifiers Are Oracles: Assessing the Test Oracles of Live Kubernetes Agent Benchmarks',
+		authors: ['Nazmus Sakib', 'Sakib Mohammed Sobaha'],
 		status: 'accepted',
-		venue: 'NeurIPS 2026 workshop “Who Verifies the Agents?”, poster',
-		venueHref: 'https://verify-agents-workshop.github.io/',
+		venue: 'ICST 2027',
+		venueHref: 'https://conf.researchr.org/home/icst-2027',
+		venueNote: '10% acceptance rate (29 of 282 submissions)',
 		description:
-			"With the Service deleted and no agent acting, the benchmark's grader still reports the fault as mitigated, because it only checks Deployment and Pod health.",
+			'First a poster at the NeurIPS 2026 workshop “Who Verifies the Agents?”, now extended from one benchmark to four. Of the 140 tasks with a grading defect, the two usual sanity checks missed 118.',
 		tags: [
 			'AI for SRE',
 			'Benchmark verifiers',
+			'Test oracles',
 			'Mutation testing',
-			'SREGym',
-			'Kubernetes',
-			'Pre-registered'
+			'AI agents',
+			'Kubernetes'
 		],
 		links: [
-			{ label: 'Paper', href: 'https://neurips.cc/virtual/2026/loc/sydney/173080', icon: 'file' },
+			{ label: 'Paper forthcoming', icon: 'file' },
 			{ label: 'Code', href: 'https://github.com/TheDeadcoder/SREMut', icon: 'github' },
+			{
+				label: 'Workshop paper',
+				href: 'https://neurips.cc/virtual/2026/loc/sydney/173080',
+				icon: 'file'
+			},
 			{ label: 'Blog post', href: '/blog/green-checks-broken-clusters', icon: 'book' }
 		],
 		badges: [
-			{ kind: 'year', text: '2026' },
-			{ kind: 'text', text: 'Peer-reviewed workshop paper' }
+			{ kind: 'year', text: '2027' },
+			{ kind: 'text', text: 'Peer-reviewed conference paper' }
 		]
 	},
 	{

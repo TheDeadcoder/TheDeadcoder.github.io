@@ -7,6 +7,19 @@ export const news = [
 		date: '2026-12',
 		text: [
 			{
+				text: 'Tasks Are Tests, Verifiers Are Oracles',
+				href: 'https://github.com/TheDeadcoder/SREMut',
+				title: true
+			},
+			', which extends my NeurIPS 2026 workshop paper, was accepted at ',
+			{ text: 'ICST 2027', href: 'https://conf.researchr.org/home/icst-2027' },
+			'. Paper forthcoming.'
+		]
+	},
+	{
+		date: '2026-12',
+		text: [
+			{
 				text: 'The Notes Remember',
 				href: 'https://github.com/TheDeadcoder/Shift-Notes',
 				title: true

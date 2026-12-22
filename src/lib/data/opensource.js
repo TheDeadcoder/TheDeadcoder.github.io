@@ -30,7 +30,22 @@ export const allOpenSource = [
 			{
 				status: 'in review',
 				summary:
-					'Audited the v1.0 graders and grouped the defects by root cause: checks that pass when nothing was done, fail correct work or crash. Opened the first fixes: CI now runs every unit test, and the Kinesis policy grader checks that only the producer can write.',
+					'Opened two more fixes from my grader audit, covering ten tasks: graders stop passing when they cannot trust or read their input, and deleting a resource the task set up scores as a failure instead of an evaluation error.',
+				links: [
+					{
+						label: 'Pull request #33',
+						href: 'https://github.com/CloudOpsBench/CloudOpsBench/pull/33'
+					},
+					{
+						label: 'Pull request #34',
+						href: 'https://github.com/CloudOpsBench/CloudOpsBench/pull/34'
+					}
+				]
+			},
+			{
+				status: 'merged',
+				summary:
+					'Audited the v1.0 graders and grouped the defects by root cause: checks that pass when nothing was done, fail correct work or crash. The first two fixes are merged: CI now runs every unit test, and the Kinesis policy grader checks that only the producer can write.',
 				links: [
 					{ label: 'Issue #14', href: 'https://github.com/CloudOpsBench/CloudOpsBench/issues/14' },
 					{

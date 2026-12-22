@@ -70,16 +70,19 @@
 	<a href="https://verify-agents-workshop.github.io/" target="_blank" rel="noopener noreferrer"
 		>Who Verifies the Agents?</a
 	>. I have since extended it from one benchmark to four, with more kinds of wrong fixes made on
-	purpose, a stopwatch on the grader and three real AI agents. The extended paper is under review at
-	ICST, and this post walks through what it found.
+	purpose, a stopwatch on the grader and three real AI agents. The extended paper, with Sakib Mohammed
+	Sobaha as co-author, has been accepted at
+	<a href="https://conf.researchr.org/home/icst-2027" target="_blank" rel="noopener noreferrer">ICST 2027</a>, and this
+	post walks through what it found.
 </p>
 
 <PaperCard
 	title="Tasks Are Tests, Verifiers Are Oracles: Assessing the Test Oracles of Live Kubernetes Agent Benchmarks"
-	authors={['Nazmus Sakib']}
-	status="under review"
-	statusText="Under review at ICST 2027"
+	authors={['Nazmus Sakib', 'Sakib Mohammed Sobaha']}
+	status="accepted"
+	statusText="Accepted at ICST 2027, 10% acceptance rate (29 of 282 submissions)"
 	links={[
+		{ label: 'Paper forthcoming' },
 		{ label: 'Workshop paper', href: 'https://neurips.cc/virtual/2026/loc/sydney/173080' },
 		{ label: 'Code: SREMut', href: 'https://github.com/TheDeadcoder/SREMut' }
 	]}
